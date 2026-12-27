@@ -1,0 +1,88 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(136deg, white, purple);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-container{
+  background-color: white;
+  width: 350px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.form-container h3{
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.form-container h2{
+  margin-bottom: 20px;
+  text-align: center;
+  color: purple;
+}
+
+.form-group{
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.form-group label{
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: purple;
+} 
+
+.form-group input{
+  width: 100%;
+  padding: 10px;
+  border: 2px Solid purple;
+  border-radius: 8px;
+}
+
+.form-group input:focus{
+  border-color: grey;
+  outline: none;
+  box-shadow: 0 0 8px rgba(255,107,107,0.3);
+}
+
+.form-group button{
+  width: 100%;
+  padding: 12px;
+  background-color: purple;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+span{
+  font-size: 14px;
+}
+
+span a{
+  color: blue;
+  text-decoration: none;
+}
+
+.text{
+  text-align: center;
+}
+
+.text a{
+  text-decoration: none;
+}
